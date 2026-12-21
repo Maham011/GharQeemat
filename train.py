@@ -254,7 +254,7 @@ print("R-squared (R2):", r2)
 
 os.makedirs("models", exist_ok=True)
 
-joblib.dump(best_model, "models/best_model.joblib")
+joblib.dump(best_model, "models/best_model.joblib", compress=3)
 
 print("\nBest model saved successfully!")
 print("Location: models/best_model.joblib")
