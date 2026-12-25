@@ -98,6 +98,10 @@ print("\n========== PROPERTIES BY CITY ==========")
 print(df["city"].value_counts())
 
 
+
+#Person 2
+
+
 # ----------------------------------------------------------
 # PART 10: PROPERTY PRICE DISTRIBUTION
 # ----------------------------------------------------------
