@@ -20,7 +20,7 @@ from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 
 
 # =====================================================
-# PERSON 3: DATA PREPARATION AND PREPROCESSING
+# PERSON 2: DATA PREPARATION AND PREPROCESSING
 # =====================================================
 
 # STEP 1: Load the dataset
@@ -192,7 +192,7 @@ preprocessor = ColumnTransformer(transformers=[
 
 
 # =====================================================
-# PERSON 4: MODEL TRAINING AND EVALUATION
+# PERSON 3: MODEL TRAINING AND EVALUATION
 # =====================================================
 
 # STEP 13: CREATE MACHINE LEARNING PIPELINES
@@ -298,20 +298,21 @@ print("\n========== MODEL COMPARISON ==========")
 print("Ridge cross-validation MAE: PKR {:,.2f}".format(ridge_cv_mae))
 print("Random Forest cross-validation MAE: PKR {:,.2f}".format(forest_cv_mae))
 
-# GridSearchCV uses negative MAE.
-# A higher best_score_ means a lower actual MAE.
+# Select the model with the lower cross-validation MAE.
 
 if ridge_search.best_score_ > forest_search.best_score_:
     best_model = ridge_search.best_estimator_
+    best_model_search = ridge_search
     best_model_name = "Ridge Regression"
     best_cv_mae = ridge_cv_mae
 else:
     best_model = forest_search.best_estimator_
+    best_model_search = forest_search
     best_model_name = "Random Forest"
     best_cv_mae = forest_cv_mae
 
 print("\nSelected model:", best_model_name)
-print("Selected model's best parameters:", best_model.named_steps["model"].get_params())
+print("Selected model's best hyperparameters:", best_model_search.best_params_)
 print("Selected model's cross-validation MAE: PKR {:,.2f}".format(best_cv_mae))
 
 
