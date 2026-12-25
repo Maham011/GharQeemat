@@ -119,7 +119,7 @@ Follow these steps to run GharQeemat on your computer.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Maham011/GharQeemat.git
 ```
 
 ### 2️⃣ Open the Project Folder
