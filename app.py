@@ -16,7 +16,7 @@ st.set_page_config(
 )
 
 
-# STEP 2: Application heading
+# STEP 2: Application headings
 
 st.title("🏠 GharQeemat")
 st.subheader("Pakistan Property Price Predictor")
