@@ -86,6 +86,7 @@ print(df["purpose"].value_counts())
 # PART 8: PROPERTY TYPE ANALYSIS
 # ----------------------------------------------------------
 
+
 print("\n========== PROPERTY TYPES ==========")
 print(df["property_type"].value_counts())
 
@@ -94,17 +95,18 @@ print(df["property_type"].value_counts())
 # PART 9: CITY ANALYSIS
 # ----------------------------------------------------------
 
+
 print("\n========== PROPERTIES BY CITY ==========")
 print(df["city"].value_counts())
 
 
-
-#Person 2
+# Data visualisation: charts of price distribution, top cities, property types and price outliers
 
 
 # ----------------------------------------------------------
 # PART 10: PROPERTY PRICE DISTRIBUTION
 # ----------------------------------------------------------
+
 
 # Use positive prices for logarithmic plotting
 valid_prices = df.loc[df["price"] > 0, "price"]
@@ -115,6 +117,7 @@ plt.hist(
     np.log10(valid_prices),
     bins=40
 )
+
 
 plt.title("Distribution of Property Prices")
 plt.xlabel("Log10 of Property Price")
@@ -136,6 +139,7 @@ plt.close()
 # ----------------------------------------------------------
 # PART 11: PROPERTY LISTINGS BY CITY
 # ----------------------------------------------------------
+
 
 plt.figure(figsize=(9, 5))
 
@@ -163,6 +167,7 @@ plt.close()
 # ----------------------------------------------------------
 # PART 12: PROPERTY TYPE DISTRIBUTION
 # ----------------------------------------------------------
+
 
 plt.figure(figsize=(9, 5))
 
@@ -198,10 +203,12 @@ plt.boxplot(
     vert=False
 )
 
+
 plt.title("Property Price Box Plot")
 plt.xlabel("Property Price")
 
 plt.tight_layout()
+
 
 # Save graph inside figures folder
 plt.savefig(
