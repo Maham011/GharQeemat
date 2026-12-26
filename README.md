@@ -177,6 +177,9 @@ GharQeemat provides an interactive interface where users can enter:
 
 The application then displays an estimated property selling price.
 
+You can access the application through this link :
+https://gharqeemat-q4dxregtzlhh48i7xv79rc.streamlit.app/
+
 ---
 
 ## ⚠️ Disclaimer
